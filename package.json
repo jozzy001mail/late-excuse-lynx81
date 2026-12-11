@@ -1,0 +1,1 @@
+{"description":"One funny excuse for being late, written to /output/entry.txt","license":"MIT","main":"main.ts","name":"late-excuse-lynx81","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
